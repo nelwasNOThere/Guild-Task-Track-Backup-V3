@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/x-icon" href="https://cdn-icons-png.flaticon.com/512/4330/4330504.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add New Game</title>
+</head>
+<body>
+    
+<a href="Main_menu.html">
+    <button class="back_button">◄</button>
+</a>  
+<div class="main-section">
+<h1>Add New Game</h1>
+<div class="form-container">
+  <div class="form-row">
+    <input type="text" placeholder="Enter a game name">
+    <button>Add Name</button>   
+  </div>
+  <div class="form-row">
+    <input type="text" placeholder="Enter background image url">
+    <button>Add Image</button>
+  </div>
+    <div class="form-row">
+    <input type="text" placeholder="Enter card image url">
+    <button>Add Card</button>
+  </div>
+  <h2>Preview</h2>
+
+<div class="preview-section">
+</div>
+
+  <button class="add-to-menu">Add To Menu</button>
+</div>  
+</div>
+
+</body>
+<style>
+body {
+  background-image: url('https://images.unsplash.com/photo-1758843407996-3596058bd71d?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDE0fHx8ZW58MHx8fHx8');
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+}
+button {
+    
+
+    border: 3px solid #222;
+    border-radius: 12px;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.preview-section {
+            width: 400px;          
+            height: 500px;          
+            background-color: transparent; 
+            border: 3px solid black;
+            padding: 20px;          
+            margin-top: 0px;   /* margin */
+            border-radius: 12px;       
+        }
+
+button:hover {
+    transform: scale(1.05);
+}
+
+.main-section {
+  width: 40vw;
+  min-height: 90vh;
+
+  margin: 0 auto;
+
+  text-align: center;
+  background-color: rgba(255, 255, 255, 0.6);
+  border: 4px solid #1a1a1a;
+  border-radius: 8px;
+  box-sizing: border-box;
+  padding: 20px; 
+ 
+}
+
+input {
+  border: 3px solid #222;
+    border-radius: 12px;
+    background-color: transparent;
+
+}
+
+
+.form-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;   
+  gap: 15px;
+  margin-top: 20px;      
+}
+
+
+.form-row {
+  display: flex;
+  justify-content: center; 
+  align-items: center;    
+  gap: 10px;
+  width: 100%;            
+}
+.add-to-menu {
+
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+    </style>
